@@ -1,0 +1,1 @@
+document.getElementById('cta-btn').addEventListener('click', () => { alert('Добро пожаловать в мир путешествий!'); });
